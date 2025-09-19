@@ -1,0 +1,974 @@
+{
+  "session_id": "2025-09-20T00:00:57.335304",
+  "step_completed": 7,
+  "created_at": "2025-09-20T00:00:57.335304",
+  "data_timestamps": {},
+  "llm_timestamps": {},
+  "user_profile": {
+    "login_history": [
+      "2025-09-20T00:00:57.335304"
+    ],
+    "last_updated": "2025-09-20T00:00:57.335304",
+    "login_count": 1,
+    "username": "patient1",
+    "user_type": "medical_operator",
+    "preferred_language": "english",
+    "session_id": "2f44ccd5-f29c-4efd-a0b5-55e4452abd20",
+    "created_at": "2025-09-20T00:00:57.335304"
+  },
+  "session_info": {
+    "session_id": "2f44ccd5-f29c-4efd-a0b5-55e4452abd20",
+    "username": "patient1",
+    "created_at": "2025-09-20T00:00:57.335304",
+    "last_updated": "2025-09-20T00:06:23.908279",
+    "user_type": "medical_operator",
+    "preferred_language": "english",
+    "highest_step_completed": 7
+  },
+  "step1": {
+    "step_name": "Case Category Selection",
+    "form_data": {
+      "case_category": "illness"
+    },
+    "ai_generated_data": {},
+    "files_uploaded": {},
+    "timestamp": "2025-09-20T00:01:00.757283",
+    "data_source": "user_input",
+    "step_completed": true
+  },
+  "step2": {
+    "step_name": "Patient Registration",
+    "form_data": {
+      "full_name": "Arshiya Mirza",
+      "date_of_birth": "2013-06-09",
+      "gender": "female",
+      "address": "C/O: Arshad Ayyub, 21, rajendra nagar, Pratapgarh, Pratapgarh, Rajasthan - 312605",
+      "diabetes": "no",
+      "hypertension": "no",
+      "asthma": "no",
+      "heart_disease": "yes",
+      "family_history": "none",
+      "other_medical_reports": "yes"
+    },
+    "ai_generated_data": {
+      "aadhaar_extraction": {
+        "aadhaar_number": "9667 8800 9134",
+        "address": "C/O: Arshad Ayyub, 21, rajendra nagar, Pratapgarh, Pratapgarh, Rajasthan - 312605",
+        "date_of_birth": "09/06/2013",
+        "extracted_from": "both sides",
+        "extraction_confidence": "high",
+        "full_name": "Arshiya Mirza",
+        "gender": "FEMALE"
+      }
+    },
+    "files_uploaded": {
+      "aadhar_combined": {
+        "filename": "aadhaar1.jpg",
+        "upload_timestamp": "2025-09-20T00:01:25.153780",
+        "field_name": "aadhar_combined",
+        "content_type": "image/jpeg"
+      }
+    },
+    "timestamp": "2025-09-20T00:01:25.167561",
+    "data_source": "user_input_and_extraction",
+    "step_completed": true
+  },
+  "step3": {
+    "step_name": "Vital Signs & Medical Photos",
+    "form_data": {
+      "temperature": "101",
+      "temperature_unit": "celsius",
+      "oxygen_saturation": "79",
+      "blood_glucose": "400",
+      "glucose_timing": "random",
+      "lung_congestion": "none",
+      "water_in_lungs": "none",
+      "ecg_available": "no"
+    },
+    "ai_generated_data": {},
+    "files_uploaded": {},
+    "custom_medical_images": [],
+    "timestamp": "2025-09-20T00:01:40.712176",
+    "data_source": "user_input_and_analysis",
+    "step_completed": true
+  },
+  "step4": {
+    "step_name": "Medical Records & Contact Information",
+    "form_data": {
+      "heart_medication": "med1",
+      "heart_dosage": "10 mg daily",
+      "other_medication": "other1",
+      "other_dosage": "other dosage daily 10 mg"
+    },
+    "ai_generated_data": {
+      "generated_questions": "[{\"abnormal_finding\":\"Body Temperature: 101.0 \u00b0C (ELEVATED - Normal: 36.1-37.2 \u00b0C)\",\"medical_concern\":\"hyperthermia or infection\",\"priority\":\"critical\",\"question\":\"Your body temperature is 101.0 \u00b0C, indicating a fever. Are you experiencing chills, sweating, or body aches?\"},{\"abnormal_finding\":\"Oxygen Saturation: 79.0 % (LOW - Normal: 95-100 %)\",\"medical_concern\":\"hypoxemia\",\"priority\":\"critical\",\"question\":\"Your oxygen saturation is 79.0%, which is significantly low. Are you experiencing shortness of breath, rapid breathing, or chest discomfort?\"},{\"abnormal_finding\":\"Blood Glucose: 400.0 mg/dL (ELEVATED - Normal: 70-140 mg/dL)\",\"medical_concern\":\"hyperglycemia or diabetic crisis\",\"priority\":\"critical\",\"question\":\"Your blood glucose level is 400.0 mg/dL, which is very high. Are you experiencing increased thirst, frequent urination, or weakness?\"}]"
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-09-20T00:02:27.604572",
+    "data_source": "user_input_and_analysis",
+    "step_completed": true
+  },
+  "step5": {
+    "step_name": "Complaints & Symptoms",
+    "form_data": {
+      "complaint_text": "fever"
+    },
+    "ai_generated_data": {
+      "symptom_insights": {
+        "analysis_text": "{\n  \"medical_labels\": [\n    {\n      \"label\": \"Fever\",\n      \"confidence\": 90,\n      \"category\": \"symptom\",\n      \"severity\": \"moderate\",\n      \"description\": \"An elevated body temperature often indicating infection or inflammation.\"\n    },\n    {\n      \"label\": \"Anemia\",\n      \"confidence\": 80,\n      \"category\": \"condition\",\n      \"severity\": \"mild\",\n      \"description\": \"A deficiency in red blood cells or hemoglobin, which can cause fatigue and weakness.\"\n    },\n    {\n      \"label\": \"Dehydration\",\n      \"confidence\": 75,\n      \"category\": \"condition\",\n      \"severity\": \"moderate\",\n      \"description\": \"A state of fluid deficit that can elevate packed cell volume and contribute to symptoms.\"\n    }\n  ],\n  \"urgency_assessment\": {\n    \"level\": \"moderate\",\n    \"reasoning\": \"Fever suggests possible infection; concomitant anemia and dehydration require assessment, but no immediate red flags such as respiratory distress or altered consciousness are indicated.\",\n    \"immediate_concerns\": [\"persistent high fever\", \"signs of organ dysfunction\", \"severe weakness or confusion\"]\n  },\n  \"key_insights\": [\n    \"Fever may be related to infectious or inflammatory processes.\",\n    \"Laboratory findings suggest anemia and dehydration, which could influence symptom severity.\",\n    \"Assessment of hydration status and further evaluation for underlying causes of anemia are recommended.\"\n  ],\n  \"symptom_summary\": {\n    \"primary_concern\": \"Fever\",\n    \"affected_systems\": [\"immune system\", \"circulatory system\"],\n    \"duration_significance\": \"The duration of the fever is unknown; persistent or worsening symptoms warrant further investigation.\",\n    \"next_steps\": \"Evaluate for infection, assess hydration and anemia status, consider additional lab tests or clinical examination to identify underlying causes.\"\n  }\n}",
+        "docs_count": 2,
+        "generated_at": "2025-09-20T00:04:07.108948",
+        "medical_docs_considered": true,
+        "medical_labels": [
+          {
+            "category": "Symptom Analysis",
+            "confidence": 75,
+            "description": "\"category\": \"symptom\",",
+            "label": "\"category\": \"symptom\",",
+            "severity": "Moderate"
+          },
+          {
+            "category": "Symptom Analysis",
+            "confidence": 75,
+            "description": "\"category\": \"condition\",",
+            "label": "\"category\": \"condition\",",
+            "severity": "Moderate"
+          },
+          {
+            "category": "Symptom Analysis",
+            "confidence": 75,
+            "description": "\"category\": \"condition\",",
+            "label": "\"category\": \"condition\",",
+            "severity": "Moderate"
+          },
+          {
+            "category": "Symptom Analysis",
+            "confidence": 75,
+            "description": "\"description\": \"A state of fluid deficit that can elevate packed cell volume and contribute to symptoms.\"",
+            "label": "\"description\": \"A state of fluid deficit that can ",
+            "severity": "Moderate"
+          },
+          {
+            "category": "Symptom Analysis",
+            "confidence": 75,
+            "description": "\"Laboratory findings suggest anemia and dehydration, which could influence symptom severity.\",",
+            "label": "\"Laboratory findings suggest anemia and dehydratio",
+            "severity": "Moderate"
+          },
+          {
+            "category": "Symptom Analysis",
+            "confidence": 75,
+            "description": "\"symptom_summary\": {",
+            "label": "\"symptom_summary\": {",
+            "severity": "Moderate"
+          },
+          {
+            "category": "Symptom Analysis",
+            "confidence": 75,
+            "description": "\"duration_significance\": \"The duration of the fever is unknown; persistent or worsening symptoms warrant further investigation.\",",
+            "label": "\"duration_significance\": \"The duration of the feve",
+            "severity": "Moderate"
+          }
+        ]
+      },
+      "insights_generated_at": "2025-09-20T00:04:07.126892",
+      "medical_documents": [
+        {
+          "id": 2,
+          "category": "imaging",
+          "categoryLabel": "Imaging Results",
+          "filename": "xray.jpg",
+          "caption": "xray image of chest taken at hospital",
+          "model": "gpt-4.1-nano",
+          "timestamp": "2025-09-19T18:33:57.795Z",
+          "fileSize": 80375,
+          "insights": {
+            "additional_notes": "Consider correlating with clinical symptoms for a comprehensive assessment.",
+            "concerns": [],
+            "confidence_level": "High",
+            "follow_up_needed": "No, unless new symptoms arise.",
+            "general_findings": "The chest X-ray shows a clear view of the thoracic cavity, including the lungs, heart, and surrounding structures. Overall, the image appears to be of good quality.",
+            "normal_features": [
+              "Normal lung markings are visible.",
+              "No signs of acute pathology such as pneumothorax or significant atelectasis.",
+              "Normal mediastinal contours."
+            ],
+            "recommendations": "Continue routine monitoring; consider follow-up imaging if symptoms develop or persist.",
+            "specific_observations": [
+              "Lungs appear clear with no significant opacities or consolidations noted.",
+              "The cardiac silhouette is within normal limits, with no signs of cardiomegaly.",
+              "Diaphragms are well-defined, and there are no signs of pleural effusion.",
+              "The bony structures, including the ribs and clavicles, appear intact without any obvious fractures."
+            ]
+          },
+          "status": "completed"
+        },
+        {
+          "id": 1,
+          "category": "laboratory",
+          "categoryLabel": "Laboratory Reports",
+          "filename": "blood.jpg",
+          "caption": "blood report from pathology dept",
+          "model": "gpt-4.1-nano",
+          "timestamp": "2025-09-19T18:33:08.415Z",
+          "fileSize": 146558,
+          "insights": {
+            "additional_notes": "The report suggests confirming anemia, which may require additional tests such as iron studies or a peripheral blood smear for further evaluation.",
+            "concerns": [
+              "Low hemoglobin levels indicating potential anemia.",
+              "Elevated packed cell volume which may suggest dehydration or other underlying conditions."
+            ],
+            "confidence_level": "High",
+            "follow_up_needed": "Yes, further investigation is warranted to determine the cause of anemia and to assess hydration status.",
+            "general_findings": "The laboratory report presents a Complete Blood Count (CBC) with several notable findings, including low hemoglobin levels and elevated packed cell volume.",
+            "normal_features": [
+              "Total RBC count is normal.",
+              "MCV, MCH, MCHC, RDW, and WBC differential counts are within normal limits."
+            ],
+            "recommendations": "Further evaluation is recommended to investigate the cause of anemia. Consider dietary assessment, iron studies, and possibly a reticulocyte count. Monitor hydration status due to elevated PCV.",
+            "specific_observations": [
+              "Hemoglobin (Hb) is 12.5 g/dL, which is below the normal range (13.0 - 17.0 g/dL), indicating potential anemia.",
+              "Packed Cell Volume (PCV) is 57.5%, which is above the normal range (40 - 50%), suggesting possible dehydration or polycythemia.",
+              "Total RBC count is within normal limits at 5.2 million/cumm.",
+              "Mean Corpuscular Volume (MCV) is 87.75 fL, which is within normal limits (83 - 101 fL).",
+              "Mean Corpuscular Hemoglobin (MCH) is 27.2 pg, which is within normal limits (27 - 32 pg).",
+              "Mean Corpuscular Hemoglobin Concentration (MCHC) is 32.8 g/dL, which is within normal limits (32.5 - 34.5 g/dL).",
+              "Red Cell Distribution Width (RDW) is 13.6%, which is within normal limits (11.6 - 14.0%).",
+              "Total WBC count is 9000 cumm, which is within normal limits (4000 - 11000 cumm).",
+              "Differential WBC count shows Neutrophils at 60%, Lymphocytes at 31%, Eosinophils at 1%, Monocytes at 7%, and Basophils at 1%, all within their respective normal ranges.",
+              "Platelet Count is 150,000 cumm, which is at the lower end of the normal range (150,000 - 410,000 cumm)."
+            ]
+          },
+          "status": "completed"
+        }
+      ],
+      "medical_docs_uploaded_at": "2025-09-20T00:04:07.126892"
+    },
+    "files_uploaded": {
+      "laboratory_20250920_000308_blood.jpg": {
+        "original_filename": "blood.jpg",
+        "saved_filename": "20250920_000308_laboratory_blood.jpg",
+        "category": "laboratory",
+        "file_path": "uploads/20250920_000308_laboratory_blood.jpg",
+        "upload_timestamp": "2025-09-20T00:03:08.401343",
+        "file_size": 146558,
+        "content_type": "image/jpeg",
+        "caption": "blood report from pathology dept",
+        "analysis_completed": true
+      },
+      "imaging_20250920_000357_xray.jpg": {
+        "original_filename": "xray.jpg",
+        "saved_filename": "20250920_000357_imaging_xray.jpg",
+        "category": "imaging",
+        "file_path": "uploads/20250920_000357_imaging_xray.jpg",
+        "upload_timestamp": "2025-09-20T00:03:57.785680",
+        "file_size": 80375,
+        "content_type": "image/jpeg",
+        "caption": "xray image of chest taken at hospital Please examine for any abnormalities, describe key findings, and provide clinical interpretations.",
+        "analysis_completed": true
+      }
+    },
+    "timestamp": "2025-09-20T00:04:07.126892",
+    "data_source": "user_input_and_ai_analysis",
+    "step_completed": true
+  },
+  "step6": {
+    "step_name": "Analysis & Diagnosis",
+    "form_data": {
+      "assessment_completed": true,
+      "clinical_summary_saved": true,
+      "final_completion_timestamp": "2025-09-20T00:04:53.595497"
+    },
+    "ai_generated_data": {
+      "clinical_summary": "Clinical Summary\n\nPatient Information:\nName: Arshiya Mirza  \nGender: Female  \nAge: Not documented  \nMedical History: Heart Disease\n\nVital Signs:\n- Temperature: 101\u00b0C (febrile)  \n- Oxygen Saturation: 79% (hypoxemia)  \n- Blood Glucose (random): 400 mg/dL (hyperglycemia)  \n- Lung Congestion: None observed\n\nPresenting Complaints:\n- Chief Complaint: Fever of recent onset  \n- Symptom Analysis:\n  - Fever onset: Within the past few hours\n  - Fever characteristics: Very hot sensation when touched; associated with chills and sweating\n  - Respiratory symptoms: Occasional shortness of breath\n  - Thirst: Increased, very thirsty\n  - General weakness: Noted as very tired and weak\n  - Skin changes: Paleness observed\n  - Chest discomfort: Presence of chest pain or tightness\n  - Skin findings: Presence of skin spots or redness\n  - Cardiovascular symptoms: Heart pounding or racing frequently\n  - Symptom progression: Symptoms are worsening\n  - Functional status: Increased fatigue and weakness affecting daily activities\n\nClinical Findings:\n- Temperature elevated at 101\u00b0C indicating fever\n- Oxygen saturation significantly decreased at 79%, suggestive of hypoxemia\n- Blood glucose markedly elevated at 400 mg/dL\n- No lung congestion detected on imaging\n- Laboratory findings (from blood report):\n  - Anemia indicated by low hemoglobin levels\n  - Elevated packed cell volume suggesting dehydration\n- Imaging (X-ray): Clear thoracic cavity with no evident pulmonary congestion or abnormalities\n\nAdditional Observations:\n- Laboratory findings suggest anemia and dehydration, which may influence symptom severity\n- No documented evidence of lung congestion on imaging\n\nAssessment Summary:\nThe patient, Arshiya Mirza, a female with a history of heart disease, presents with acute febrile illness characterized by high fever, hypoxemia, hyperglycemia, pallor, dehydration, and anemia. She reports associated symptoms including chills, sweating, shortness of breath, increased thirst, fatigue, chest tightness, skin changes, and palpitations. The clinical picture indicates a worsening infectious or inflammatory process with systemic involvement, compounded by underlying comorbidities. Laboratory and imaging data support the presence of anemia, dehydration, and absence of pulmonary congestion.",
+      "summary_generated_at": "2025-09-20T00:04:53.595497",
+      "assessment_completed": true,
+      "final_review_status": "completed",
+      "questions_skipped": false,
+      "questions_answered": 12,
+      "question_responses": {
+        "0": {
+          "question": "When did you first notice that you had a fever or felt unusually hot?",
+          "category": "onset",
+          "answer_value": "Within the past few hours",
+          "timestamp": "2025-09-19T18:34:25.757Z"
+        },
+        "1": {
+          "question": "How high does your temperature feel when you touch your forehead or neck?",
+          "category": "characteristics",
+          "answer_value": "Very hot",
+          "timestamp": "2025-09-19T18:34:27.108Z"
+        },
+        "2": {
+          "question": "Do you experience chills or sweating along with your fever?",
+          "category": "characteristics",
+          "answer_value": "Yes, chills and sweating",
+          "timestamp": "2025-09-19T18:34:28.339Z"
+        },
+        "3": {
+          "question": "Have you noticed any difficulty breathing or shortness of breath recently?",
+          "category": "characteristics",
+          "answer_value": "Yes, often",
+          "timestamp": "2025-09-19T18:34:29.538Z"
+        },
+        "4": {
+          "question": "Are you feeling more thirsty or needing to drink more water than usual?",
+          "category": "characteristics",
+          "answer_value": "Yes, very thirsty",
+          "timestamp": "2025-09-19T18:34:30.893Z"
+        },
+        "5": {
+          "question": "Have you noticed feeling more tired, weak, or dizzy lately?",
+          "category": "characteristics",
+          "answer_value": "Yes, very tired",
+          "timestamp": "2025-09-19T18:34:32.377Z"
+        },
+        "6": {
+          "question": "Have you observed any changes in your skin, such as paleness, or color that looks different?",
+          "category": "characteristics",
+          "answer_value": "Yes, paler than usual",
+          "timestamp": "2025-09-19T18:34:33.779Z"
+        },
+        "7": {
+          "question": "Do you have any pain or discomfort in your chest or around your lungs?",
+          "category": "characteristics",
+          "answer_value": "Yes, chest pain or tightness",
+          "timestamp": "2025-09-19T18:34:35.443Z"
+        },
+        "8": {
+          "question": "Have you noticed any swelling, redness, or new skin spots anywhere on your body?",
+          "category": "characteristics",
+          "answer_value": "Yes, on my skin",
+          "timestamp": "2025-09-19T18:34:39.672Z"
+        },
+        "9": {
+          "question": "Do you feel your heart pounding or racing sometimes?",
+          "category": "characteristics",
+          "answer_value": "Yes, often",
+          "timestamp": "2025-09-19T18:34:41.328Z"
+        },
+        "10": {
+          "question": "Are you experiencing any ongoing or worsening symptoms that concern you now?",
+          "category": "severity",
+          "answer_value": "Yes, my symptoms are getting worse",
+          "timestamp": "2025-09-19T18:34:42.618Z"
+        },
+        "11": {
+          "question": "Have you noticed any recent changes in your energy or ability to do daily activities?",
+          "category": "severity",
+          "answer_value": "Yes, I feel much more tired or weak",
+          "timestamp": "2025-09-19T18:34:43.751Z"
+        }
+      },
+      "original_questions": [
+        {
+          "category": "onset",
+          "options": [
+            "Within the past few hours",
+            "Earlier today",
+            "Yesterday",
+            "More than a day ago",
+            "I'm not sure"
+          ],
+          "question": "When did you first notice that you had a fever or felt unusually hot?",
+          "relevance": "Identifying when the fever started helps determine if it's recent or ongoing, which can influence urgency.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Very hot",
+            "Warm",
+            "Slightly warm",
+            "Not warm at all",
+            "I'm not sure"
+          ],
+          "question": "How high does your temperature feel when you touch your forehead or neck?",
+          "relevance": "Feeling how hot your skin feels can help gauge the severity of your fever without needing measurements.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, chills and sweating",
+            "Only chills",
+            "Only sweating",
+            "No chills or sweating",
+            "I'm not sure"
+          ],
+          "question": "Do you experience chills or sweating along with your fever?",
+          "relevance": "Chills and sweating are common symptoms that can signal how your body is responding to the fever.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, often",
+            "Sometimes",
+            "Rarely",
+            "No, not at all",
+            "I'm not sure"
+          ],
+          "question": "Have you noticed any difficulty breathing or shortness of breath recently?",
+          "relevance": "Breathing problems can be related to dehydration or other underlying issues, especially with dehydration signs in labs.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, very thirsty",
+            "A little more thirsty",
+            "No change",
+            "I feel less thirsty",
+            "I'm not sure"
+          ],
+          "question": "Are you feeling more thirsty or needing to drink more water than usual?",
+          "relevance": "Increased thirst can be a sign of dehydration, which is relevant given the lab findings of dehydration.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, very tired",
+            "Somewhat tired",
+            "No, normal energy",
+            "Feeling more energetic",
+            "I'm not sure"
+          ],
+          "question": "Have you noticed feeling more tired, weak, or dizzy lately?",
+          "relevance": "Fatigue and dizziness can be signs of anemia or dehydration affecting your energy levels.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, paler than usual",
+            "No change",
+            "Skin looks more yellow or jaundiced",
+            "I'm not sure"
+          ],
+          "question": "Have you observed any changes in your skin, such as paleness, or color that looks different?",
+          "relevance": "Changes in skin color can be related to anemia or other blood conditions shown in the lab reports.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, chest pain or tightness",
+            "Discomfort when breathing",
+            "No chest issues",
+            "I'm not sure"
+          ],
+          "question": "Do you have any pain or discomfort in your chest or around your lungs?",
+          "relevance": "Chest pain or discomfort could relate to lung or heart issues that imaging might investigate.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, on my skin",
+            "No changes",
+            "I notice some spots or swelling",
+            "I'm not sure"
+          ],
+          "question": "Have you noticed any swelling, redness, or new skin spots anywhere on your body?",
+          "relevance": "Skin changes could be relevant if there's infection or other skin-related conditions linked to your overall health.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "characteristics",
+          "options": [
+            "Yes, often",
+            "Sometimes",
+            "No, never",
+            "I'm not sure"
+          ],
+          "question": "Do you feel your heart pounding or racing sometimes?",
+          "relevance": "A fast heart rate can be related to fever or dehydration, which are concerns here.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "severity",
+          "options": [
+            "Yes, my symptoms are getting worse",
+            "Symptoms are stable",
+            "Symptoms are improving",
+            "I'm not sure"
+          ],
+          "question": "Are you experiencing any ongoing or worsening symptoms that concern you now?",
+          "relevance": "Understanding if symptoms are worsening helps gauge if medical attention is needed promptly.",
+          "type": "multiple_choice"
+        },
+        {
+          "category": "severity",
+          "options": [
+            "Yes, I feel much more tired or weak",
+            "No change",
+            "I feel better than before",
+            "I'm not sure"
+          ],
+          "question": "Have you noticed any recent changes in your energy or ability to do daily activities?",
+          "relevance": "Changes in energy levels can reflect underlying issues like anemia or dehydration affecting your daily life.",
+          "type": "multiple_choice"
+        }
+      ],
+      "analysis_metadata": {
+        "total_questions_generated": 12,
+        "questions_answered": 12,
+        "completion_timestamp": "2025-09-19T18:34:45.151Z"
+      },
+      "total_questions_generated": 12,
+      "total_questions_answered": 12,
+      "completion_rate": 1.0,
+      "completed_at": "2025-09-20T00:04:45.161168",
+      "session_data": {
+        "questions_generated_from": {
+          "step3_vitals": true,
+          "step4_followups": true,
+          "step5_symptoms": true
+        },
+        "priority_distribution": {
+          "step5_priority": 0.8,
+          "step3_step4_priority": 0.2
+        }
+      },
+      "organized_qa_pairs": [
+        {
+          "question_index": 0,
+          "question_text": "When did you first notice that you had a fever or felt unusually hot?",
+          "question_category": "onset",
+          "answer": "Within the past few hours",
+          "answered_at": "2025-09-19T18:34:25.757Z",
+          "original_question_data": {
+            "category": "onset",
+            "options": [
+              "Within the past few hours",
+              "Earlier today",
+              "Yesterday",
+              "More than a day ago",
+              "I'm not sure"
+            ],
+            "question": "When did you first notice that you had a fever or felt unusually hot?",
+            "relevance": "Identifying when the fever started helps determine if it's recent or ongoing, which can influence urgency.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 1,
+          "question_text": "How high does your temperature feel when you touch your forehead or neck?",
+          "question_category": "characteristics",
+          "answer": "Very hot",
+          "answered_at": "2025-09-19T18:34:27.108Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Very hot",
+              "Warm",
+              "Slightly warm",
+              "Not warm at all",
+              "I'm not sure"
+            ],
+            "question": "How high does your temperature feel when you touch your forehead or neck?",
+            "relevance": "Feeling how hot your skin feels can help gauge the severity of your fever without needing measurements.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 2,
+          "question_text": "Do you experience chills or sweating along with your fever?",
+          "question_category": "characteristics",
+          "answer": "Yes, chills and sweating",
+          "answered_at": "2025-09-19T18:34:28.339Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, chills and sweating",
+              "Only chills",
+              "Only sweating",
+              "No chills or sweating",
+              "I'm not sure"
+            ],
+            "question": "Do you experience chills or sweating along with your fever?",
+            "relevance": "Chills and sweating are common symptoms that can signal how your body is responding to the fever.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 3,
+          "question_text": "Have you noticed any difficulty breathing or shortness of breath recently?",
+          "question_category": "characteristics",
+          "answer": "Yes, often",
+          "answered_at": "2025-09-19T18:34:29.538Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, often",
+              "Sometimes",
+              "Rarely",
+              "No, not at all",
+              "I'm not sure"
+            ],
+            "question": "Have you noticed any difficulty breathing or shortness of breath recently?",
+            "relevance": "Breathing problems can be related to dehydration or other underlying issues, especially with dehydration signs in labs.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 4,
+          "question_text": "Are you feeling more thirsty or needing to drink more water than usual?",
+          "question_category": "characteristics",
+          "answer": "Yes, very thirsty",
+          "answered_at": "2025-09-19T18:34:30.893Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, very thirsty",
+              "A little more thirsty",
+              "No change",
+              "I feel less thirsty",
+              "I'm not sure"
+            ],
+            "question": "Are you feeling more thirsty or needing to drink more water than usual?",
+            "relevance": "Increased thirst can be a sign of dehydration, which is relevant given the lab findings of dehydration.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 5,
+          "question_text": "Have you noticed feeling more tired, weak, or dizzy lately?",
+          "question_category": "characteristics",
+          "answer": "Yes, very tired",
+          "answered_at": "2025-09-19T18:34:32.377Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, very tired",
+              "Somewhat tired",
+              "No, normal energy",
+              "Feeling more energetic",
+              "I'm not sure"
+            ],
+            "question": "Have you noticed feeling more tired, weak, or dizzy lately?",
+            "relevance": "Fatigue and dizziness can be signs of anemia or dehydration affecting your energy levels.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 6,
+          "question_text": "Have you observed any changes in your skin, such as paleness, or color that looks different?",
+          "question_category": "characteristics",
+          "answer": "Yes, paler than usual",
+          "answered_at": "2025-09-19T18:34:33.779Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, paler than usual",
+              "No change",
+              "Skin looks more yellow or jaundiced",
+              "I'm not sure"
+            ],
+            "question": "Have you observed any changes in your skin, such as paleness, or color that looks different?",
+            "relevance": "Changes in skin color can be related to anemia or other blood conditions shown in the lab reports.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 7,
+          "question_text": "Do you have any pain or discomfort in your chest or around your lungs?",
+          "question_category": "characteristics",
+          "answer": "Yes, chest pain or tightness",
+          "answered_at": "2025-09-19T18:34:35.443Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, chest pain or tightness",
+              "Discomfort when breathing",
+              "No chest issues",
+              "I'm not sure"
+            ],
+            "question": "Do you have any pain or discomfort in your chest or around your lungs?",
+            "relevance": "Chest pain or discomfort could relate to lung or heart issues that imaging might investigate.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 8,
+          "question_text": "Have you noticed any swelling, redness, or new skin spots anywhere on your body?",
+          "question_category": "characteristics",
+          "answer": "Yes, on my skin",
+          "answered_at": "2025-09-19T18:34:39.672Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, on my skin",
+              "No changes",
+              "I notice some spots or swelling",
+              "I'm not sure"
+            ],
+            "question": "Have you noticed any swelling, redness, or new skin spots anywhere on your body?",
+            "relevance": "Skin changes could be relevant if there's infection or other skin-related conditions linked to your overall health.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 9,
+          "question_text": "Do you feel your heart pounding or racing sometimes?",
+          "question_category": "characteristics",
+          "answer": "Yes, often",
+          "answered_at": "2025-09-19T18:34:41.328Z",
+          "original_question_data": {
+            "category": "characteristics",
+            "options": [
+              "Yes, often",
+              "Sometimes",
+              "No, never",
+              "I'm not sure"
+            ],
+            "question": "Do you feel your heart pounding or racing sometimes?",
+            "relevance": "A fast heart rate can be related to fever or dehydration, which are concerns here.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 10,
+          "question_text": "Are you experiencing any ongoing or worsening symptoms that concern you now?",
+          "question_category": "severity",
+          "answer": "Yes, my symptoms are getting worse",
+          "answered_at": "2025-09-19T18:34:42.618Z",
+          "original_question_data": {
+            "category": "severity",
+            "options": [
+              "Yes, my symptoms are getting worse",
+              "Symptoms are stable",
+              "Symptoms are improving",
+              "I'm not sure"
+            ],
+            "question": "Are you experiencing any ongoing or worsening symptoms that concern you now?",
+            "relevance": "Understanding if symptoms are worsening helps gauge if medical attention is needed promptly.",
+            "type": "multiple_choice"
+          }
+        },
+        {
+          "question_index": 11,
+          "question_text": "Have you noticed any recent changes in your energy or ability to do daily activities?",
+          "question_category": "severity",
+          "answer": "Yes, I feel much more tired or weak",
+          "answered_at": "2025-09-19T18:34:43.751Z",
+          "original_question_data": {
+            "category": "severity",
+            "options": [
+              "Yes, I feel much more tired or weak",
+              "No change",
+              "I feel better than before",
+              "I'm not sure"
+            ],
+            "question": "Have you noticed any recent changes in your energy or ability to do daily activities?",
+            "relevance": "Changes in energy levels can reflect underlying issues like anemia or dehydration affecting your daily life.",
+            "type": "multiple_choice"
+          }
+        }
+      ]
+    },
+    "files_uploaded": {},
+    "timestamp": "2025-09-20T00:04:53.624206",
+    "data_source": "ai_analysis",
+    "step_completed": true
+  },
+  "step7": {
+    "step_name": "ICD11 Code Generation & Analysis",
+    "form_data": {
+      "icd_generation_completed": true,
+      "codes_generated": 6,
+      "patient_email": "flyhighrohit10@gmail.com",
+      "patient_phone": "1231231231",
+      "contact_info_completed": true,
+      "contact_info_timestamp": "2025-09-20T00:05:25.376462",
+      "clinical_summary_edited": "Patient Clinical Summary\nPatient Information:\n- Name: Arshiya Mirza\n- Age: Not documented\n- Gender: Female\nVital Signs:\n- Temperature: 101\u00b0C (febrile)\n- Oxygen Saturation: 79% (hypoxemia)\n- Blood Glucose: 400 mg/dL (hyperglycemia)\n- Other vitals: Lung congestion: None observed\nPresenting Complaints:\n- Chief Complaint: Fever of recent onset\n- Symptom Analysis:\n- Fever onset: Within the past few hours\n- Fever characteristics: Very hot sensation when touched; associated with chills and sweating\n- Respiratory symptoms: Occasional shortness of breath\n- Thirst: Increased, very thirsty\n- General weakness: Noted as very tired and weak\n- Skin changes: Paleness observed\n- Chest discomfort: Presence of chest pain or tightness\n- Skin findings: Presence of skin spots or redness\n- Cardiovascular symptoms: Heart pounding or racing frequently\n- Symptom progression: Symptoms are worsening\n- Functional status: Increased fatigue and weakness affecting daily activities\nClinical Findings:\n- Temperature elevated at 101\u00b0C indicating fever\n- Oxygen saturation significantly decreased at 79%, suggestive of hypoxemia\n- Blood glucose markedly elevated at 400 mg/dL\n- No lung congestion detected on imaging\n- Laboratory findings (from blood report):\n- Anemia indicated by low hemoglobin levels\n- Elevated packed cell volume suggesting dehydration\n- Imaging (X-ray): Clear thoracic cavity with no evident pulmonary congestion or abnormalities\nAdditional Observations:\n- Laboratory findings suggest anemia and dehydration, which may influence symptom severity\n- No documented evidence of lung congestion on imaging\nAssessment Summary:\nThe patient, Arshiya Mirza, a female with a history of heart disease, presents with an acute febrile illness characterized by high fever, hypoxemia, hyperglycemia, pallor, dehydration, and anemia. She reports associated symptoms including chills, sweating, shortness of breath, increased thirst, fatigue, chest tightness, skin changes, and palpitations. The clinical picture indicates a worsening infectious or inflammatory process with systemic involvement, compounded by underlying comorbidities. Laboratory and imaging data support the presence of anemia, dehydration, and absence of pulmonary congestion.",
+      "completion_timestamp": "2025-09-20T00:06:22.892114",
+      "session_duration": 0,
+      "final_codes_count": 2,
+      "total_eliminations": 4,
+      "total_lab_tests": 5,
+      "step_status": "differential_questioning_completed_with_lab_tests",
+      "expert_review_submitted": true,
+      "submission_timestamp": "2025-09-19T18:36:23.884Z",
+      "completion_status": "submitted_for_expert_review",
+      "total_icd_codes": 2,
+      "differential_questions_answered": 4
+    },
+    "ai_generated_data": {
+      "clinical_summary": "Patient Clinical Summary\nPatient Information:\n- Name: Arshiya Mirza\n- Age: Not documented\n- Gender: Female\nVital Signs:\n- Temperature: 101\u00b0C (febrile)\n- Oxygen Saturation: 79% (hypoxemia)\n- Blood Glucose: 400 mg/dL (hyperglycemia)\n- Other vitals: Lung congestion: None observed\nPresenting Complaints:\n- Chief Complaint: Fever of recent onset\n- Symptom Analysis:\n- Fever onset: Within the past few hours\n- Fever characteristics: Very hot sensation when touched; associated with chills and sweating\n- Respiratory symptoms: Occasional shortness of breath\n- Thirst: Increased, very thirsty\n- General weakness: Noted as very tired and weak\n- Skin changes: Paleness observed\n- Chest discomfort: Presence of chest pain or tightness\n- Skin findings: Presence of skin spots or redness\n- Cardiovascular symptoms: Heart pounding or racing frequently\n- Symptom progression: Symptoms are worsening\n- Functional status: Increased fatigue and weakness affecting daily activities\nClinical Findings:\n- Temperature elevated at 101\u00b0C indicating fever\n- Oxygen saturation significantly decreased at 79%, suggestive of hypoxemia\n- Blood glucose markedly elevated at 400 mg/dL\n- No lung congestion detected on imaging\n- Laboratory findings (from blood report):\n- Anemia indicated by low hemoglobin levels\n- Elevated packed cell volume suggesting dehydration\n- Imaging (X-ray): Clear thoracic cavity with no evident pulmonary congestion or abnormalities\nAdditional Observations:\n- Laboratory findings suggest anemia and dehydration, which may influence symptom severity\n- No documented evidence of lung congestion on imaging\nAssessment Summary:\nThe patient, Arshiya Mirza, a female with a history of heart disease, presents with an acute febrile illness characterized by high fever, hypoxemia, hyperglycemia, pallor, dehydration, and anemia. She reports associated symptoms including chills, sweating, shortness of breath, increased thirst, fatigue, chest tightness, skin changes, and palpitations. The clinical picture indicates a worsening infectious or inflammatory process with systemic involvement, compounded by underlying comorbidities. Laboratory and imaging data support the presence of anemia, dehydration, and absence of pulmonary congestion.",
+      "patient_data_summary": "Vitals: step_name: Patient Registration, form_data: {'full_name': 'Arshiya Mirza', 'date_of_birth': '2013-06-09', 'gender': 'female', 'address': 'C/O: Arshad Ayyub, 21, rajendra nagar, Pratapgarh, Pratapgarh, Rajasthan - 312605', 'diabetes': 'no', 'hypertension': 'no', 'asthma': 'no', 'heart_disease': 'yes', 'family_history': 'none', 'other_medical_reports': 'yes'}, ai_generated_data: {'aadhaar_extraction': {'aadhaar_number': '9667 8800 9134', 'address': 'C/O: Arshad Ayyub, 21, rajendra nagar, Pratapgarh, Pratapgarh, Rajasthan - 312605', 'date_of_birth': '09/06/2013', 'extracted_from': 'both sides', 'extraction_confidence': 'high', 'full_name': 'Arshiya Mirza', 'gender': 'FEMALE'}}, files_uploaded: {'aadhar_combined': {'filename': 'aadhaar1.jpg', 'upload_timestamp': '2025-09-20T00:01:25.153780', 'field_name': 'aadhar_combined', 'content_type': 'image/jpeg'}}, data_source: user_input_and_extraction, step_completed: True; Medical History: step_name: Vital Signs & Medical Photos, form_data: {'temperature': '101', 'temperature_unit': 'celsius', 'oxygen_saturation': '79', 'blood_glucose': '400', 'glucose_timing': 'random', 'lung_congestion': 'none', 'water_in_lungs': 'none', 'ecg_available': 'no'}, data_source: user_input_and_analysis, step_completed: True; Physical Exam: step_name: Medical Records & Contact Information, form_data: {'heart_medication': 'med1', 'heart_dosage': '10 mg daily', 'other_medication': 'other1', 'other_dosage': 'other dosage daily 10 mg'}, ai_generated_data: {'generated_questions': '[{\"abnormal_finding\":\"Body Temperature: 101.0 \u00b0C (ELEVATED - Normal: 36.1-37.2 \u00b0C)\",\"medical_concern\":\"hyperthermia or infection\",\"priority\":\"critical\",\"question\":\"Your body temperature is 101.0 \u00b0C, indicating a fever. Are you experiencing chills, sweating, or body aches?\"},{\"abnormal_finding\":\"Oxygen Saturation: 79.0 % (LOW - Normal: 95-100 %)\",\"medical_concern\":\"hypoxemia\",\"priority\":\"critical\",\"question\":\"Your oxygen saturation is 79.0%, which is significantly low. Are you experiencing shortness of breath, rapid breathing, or chest discomfort?\"},{\"abnormal_finding\":\"Blood Glucose: 400.0 mg/dL (ELEVATED - Normal: 70-140 mg/dL)\",\"medical_concern\":\"hyperglycemia or diabetic crisis\",\"priority\":\"critical\",\"question\":\"Your blood glucose level is 400.0 mg/dL, which is very high. Are you experiencing increased thirst, frequent urination, or weakness?\"}]'}, data_source: user_input_and_analysis, step_completed: True; Symptoms & Lab Results: step_name: Complaints & Symptoms, form_data: {'complaint_text': 'fever'}, ai_generated_data: {'symptom_insights': {'analysis_text': '{\\n  \"medical_labels\": [\\n    {\\n      \"label\": \"Fever\",\\n      \"confidence\": 90,\\n      \"category\": \"symptom\",\\n      \"severity\": \"moderate\",\\n      \"description\": \"An elevated body temperature often indicating infection or inflammation.\"\\n    },\\n    {\\n      \"label\": \"Anemia\",\\n      \"confidence\": 80,\\n      \"category\": \"condition\",\\n      \"severity\": \"mild\",\\n      \"description\": \"A deficiency in red blood cells or hemoglobin, which can cause fatigue and weakness.\"\\n    },\\n    {\\n      \"label\": \"Dehydration\",\\n      \"confidence\": 75,\\n      \"category\": \"condition\",\\n      \"severity\": \"moderate\",\\n      \"description\": \"A state of fluid deficit that can elevate packed cell volume and contribute to symptoms.\"\\n    }\\n  ],\\n  \"urgency_assessment\": {\\n    \"level\": \"moderate\",\\n    \"reasoning\": \"Fever suggests possible infection; concomitant anemia and dehydration require assessment, but no immediate red flags such as respiratory distress or altered consciousness are indicated.\",\\n    \"immediate_concerns\": [\"persistent high fever\", \"signs of organ dysfunction\", \"severe weakness or confusion\"]\\n  },\\n  \"key_insights\": [\\n    \"Fever may be related to infectious or inflammatory processes.\",\\n    \"Laboratory findings suggest anemia and dehydration, which could influence symptom severity.\",\\n    \"Assessment of hydration status and further evaluation for underlying causes of anemia are recommended.\"\\n  ],\\n  \"symptom_summary\": {\\n    \"primary_concern\": \"Fever\",\\n    \"affected_systems\": [\"immune system\", \"circulatory system\"],\\n    \"duration_significance\": \"The duration of the fever is unknown; persistent or worsening symptoms warrant further investigation.\",\\n    \"next_steps\": \"Evaluate for infection, assess hydration and anemia status, consider additional lab tests or clinical examination to identify underlying causes.\"\\n  }\\n}', 'docs_count': 2, 'generated_at': '2025-09-20T00:04:07.108948', 'medical_docs_considered': True, 'medical_labels': [{'category': 'Symptom Analysis', 'confidence': 75, 'description': '\"category\": \"symptom\",', 'label': '\"category\": \"symptom\",', 'severity': 'Moderate'}, {'category': 'Symptom Analysis', 'confidence': 75, 'description': '\"category\": \"condition\",', 'label': '\"category\": \"condition\",', 'severity': 'Moderate'}, {'category': 'Symptom Analysis', 'confidence': 75, 'description': '\"category\": \"condition\",', 'label': '\"category\": \"condition\",', 'severity': 'Moderate'}, {'category': 'Symptom Analysis', 'confidence': 75, 'description': '\"description\": \"A state of fluid deficit that can elevate packed cell volume and contribute to symptoms.\"', 'label': '\"description\": \"A state of fluid deficit that can ', 'severity': 'Moderate'}, {'category': 'Symptom Analysis', 'confidence': 75, 'description': '\"Laboratory findings suggest anemia and dehydration, which could influence symptom severity.\",', 'label': '\"Laboratory findings suggest anemia and dehydratio', 'severity': 'Moderate'}, {'category': 'Symptom Analysis', 'confidence': 75, 'description': '\"symptom_summary\": {', 'label': '\"symptom_summary\": {', 'severity': 'Moderate'}, {'category': 'Symptom Analysis', 'confidence': 75, 'description': '\"duration_significance\": \"The duration of the fever is unknown; persistent or worsening symptoms warrant further investigation.\",', 'label': '\"duration_significance\": \"The duration of the feve', 'severity': 'Moderate'}]}, 'insights_generated_at': '2025-09-20T00:04:07.126892', 'medical_documents': [{'id': 2, 'category': 'imaging', 'categoryLabel': 'Imaging Results', 'filename': 'xray.jpg', 'caption': 'xray image of chest taken at hospital', 'model': 'gpt-4.1-nano', 'timestamp': '2025-09-19T18:33:57.795Z', 'fileSize': 80375, 'insights': {'additional_notes': 'Consider correlating with clinical symptoms for a comprehensive assessment.', 'concerns': [], 'confidence_level': 'High', 'follow_up_needed': 'No, unless new symptoms arise.', 'general_findings': 'The chest X-ray shows a clear view of the thoracic cavity, including the lungs, heart, and surrounding structures. Overall, the image appears to be of good quality.', 'normal_features': ['Normal lung markings are visible.', 'No signs of acute pathology such as pneumothorax or significant atelectasis.', 'Normal mediastinal contours.'], 'recommendations': 'Continue routine monitoring; consider follow-up imaging if symptoms develop or persist.', 'specific_observations': ['Lungs appear clear with no significant opacities or consolidations noted.', 'The cardiac silhouette is within normal limits, with no signs of cardiomegaly.', 'Diaphragms are well-defined, and there are no signs of pleural effusion.', 'The bony structures, including the ribs and clavicles, appear intact without any obvious fractures.']}, 'status': 'completed'}, {'id': 1, 'category': 'laboratory', 'categoryLabel': 'Laboratory Reports', 'filename': 'blood.jpg', 'caption': 'blood report from pathology dept', 'model': 'gpt-4.1-nano', 'timestamp': '2025-09-19T18:33:08.415Z', 'fileSize': 146558, 'insights': {'additional_notes': 'The report suggests confirming anemia, which may require additional tests such as iron studies or a peripheral blood smear for further evaluation.', 'concerns': ['Low hemoglobin levels indicating potential anemia.', 'Elevated packed cell volume which may suggest dehydration or other underlying conditions.'], 'confidence_level': 'High', 'follow_up_needed': 'Yes, further investigation is warranted to determine the cause of anemia and to assess hydration status.', 'general_findings': 'The laboratory report presents a Complete Blood Count (CBC) with several notable findings, including low hemoglobin levels and elevated packed cell volume.', 'normal_features': ['Total RBC count is normal.', 'MCV, MCH, MCHC, RDW, and WBC differential counts are within normal limits.'], 'recommendations': 'Further evaluation is recommended to investigate the cause of anemia. Consider dietary assessment, iron studies, and possibly a reticulocyte count. Monitor hydration status due to elevated PCV.', 'specific_observations': ['Hemoglobin (Hb) is 12.5 g/dL, which is below the normal range (13.0 - 17.0 g/dL), indicating potential anemia.', 'Packed Cell Volume (PCV) is 57.5%, which is above the normal range (40 - 50%), suggesting possible dehydration or polycythemia.', 'Total RBC count is within normal limits at 5.2 million/cumm.', 'Mean Corpuscular Volume (MCV) is 87.75 fL, which is within normal limits (83 - 101 fL).', 'Mean Corpuscular Hemoglobin (MCH) is 27.2 pg, which is within normal limits (27 - 32 pg).', 'Mean Corpuscular Hemoglobin Concentration (MCHC) is 32.8 g/dL, which is within normal limits (32.5 - 34.5 g/dL).', 'Red Cell Distribution Width (RDW) is 13.6%, which is within normal limits (11.6 - 14.0%).', 'Total WBC count is 9000 cumm, which is within normal limits (4000 - 11000 cumm).', 'Differential WBC count shows Neutrophils at 60%, Lymphocytes at 31%, Eosinophils at 1%, Monocytes at 7%, and Basophils at 1%, all within their respective normal ranges.', 'Platelet Count is 150,000 cumm, which is at the lower end of the normal range (150,000 - 410,000 cumm).']}, 'status': 'completed'}], 'medical_docs_uploaded_at': '2025-09-20T00:04:07.126892'}, files_uploaded: {'laboratory_20250920_000308_blood.jpg': {'original_filename': 'blood.jpg', 'saved_filename': '20250920_000308_laboratory_blood.jpg', 'category': 'laboratory', 'file_path': 'uploads/20250920_000308_laboratory_blood.jpg', 'upload_timestamp': '2025-09-20T00:03:08.401343', 'file_size': 146558, 'content_type': 'image/jpeg', 'caption': 'blood report from pathology dept', 'analysis_completed': True}, 'imaging_20250920_000357_xray.jpg': {'original_filename': 'xray.jpg', 'saved_filename': '20250920_000357_imaging_xray.jpg', 'category': 'imaging', 'file_path': 'uploads/20250920_000357_imaging_xray.jpg', 'upload_timestamp': '2025-09-20T00:03:57.785680', 'file_size': 80375, 'content_type': 'image/jpeg', 'caption': 'xray image of chest taken at hospital Please examine for any abnormalities, describe key findings, and provide clinical interpretations.', 'analysis_completed': True}}, data_source: user_input_and_ai_analysis, step_completed: True",
+      "icd_codes_generated": [
+        {
+          "code": "RA01.0",
+          "confidence": 95,
+          "description": "Sepsis characterized by systemic inflammatory response with high fever, tachycardia, hypotension, and evidence of systemic infection, consistent with the patient's febrile state, hypoxemia, and systemic symptoms.",
+          "title": "Bacterial sepsis of unspecified organism"
+        },
+        {
+          "code": "BA00.0",
+          "confidence": 85,
+          "description": "Elevated packed cell volume and clinical signs suggest dehydration, which can exacerbate systemic symptoms and complicate underlying conditions.",
+          "title": "Dehydration"
+        }
+      ],
+      "elimination_history": [
+        {
+          "eliminated_code": "2A00.0",
+          "reasoning": "The patient's persistent and severe thirst, even after drinking water, strongly suggests hyperglycemia or diabetes mellitus. Since the patient already has a documented blood glucose level of 400 mg/dL, which indicates uncontrolled diabetes, the presence of ongoing thirst aligns with this diagnosis. Therefore, the code for 'Type 2 diabetes mellitus without complication' (2A00.0) is less relevant as an isolated diagnosis in this context and can be eliminated. The other codes are more directly related to the current acute presentation.",
+          "question": "Do you feel very thirsty all the time, even after drinking water?",
+          "answer": "Yes"
+        },
+        {
+          "eliminated_code": "LA32.0",
+          "reasoning": "The patient's report of skin spots or redness suggests a dermatological or infectious skin manifestation, which is inconsistent with a diagnosis of unspecified anemia. Therefore, anemia (LA32.0) is less directly related to the skin findings and can be reasonably eliminated.",
+          "question": "Do you notice any changes in your skin color or any unusual spots on your skin?",
+          "answer": "Yes"
+        },
+        {
+          "eliminated_code": "XA0Z",
+          "reasoning": "The patient's answer indicates palpitations or a racing heart, which is a symptom rather than a direct indicator of hypoxemia. Since hypoxemia (XA0Z) is a measurable oxygen deficiency, the symptom of a racing heart does not specifically confirm or rule out hypoxemia. Therefore, based on the clinical context and the symptom described, hypoxemia (XA0Z) can be reasonably eliminated as the primary diagnosis code in this scenario.",
+          "question": "Does it feel like your heart is racing or pounding more than usual?",
+          "answer": "Yes"
+        },
+        {
+          "eliminated_code": "BA60.0",
+          "reasoning": "The patient's symptoms are consistent with a systemic infectious process, and the question about worsening symptoms with activity suggests a dynamic condition like sepsis rather than a nonspecific febrile illness. Since the patient exhibits signs of systemic infection and sepsis, the diagnosis of a general febrile illness (BA60.0) is less specific and can be excluded. The other codes (RA01.0 and BA00.0) are more directly supported by the clinical findings, making BA60.0 the least appropriate to retain.",
+          "question": "Does it feel like your symptoms get worse when you are active or moving around?",
+          "answer": "Yes"
+        }
+      ],
+      "differential_questions": [
+        {
+          "eliminated_code": "2A00.0",
+          "reasoning": "The patient's persistent and severe thirst, even after drinking water, strongly suggests hyperglycemia or diabetes mellitus. Since the patient already has a documented blood glucose level of 400 mg/dL, which indicates uncontrolled diabetes, the presence of ongoing thirst aligns with this diagnosis. Therefore, the code for 'Type 2 diabetes mellitus without complication' (2A00.0) is less relevant as an isolated diagnosis in this context and can be eliminated. The other codes are more directly related to the current acute presentation.",
+          "question": "Do you feel very thirsty all the time, even after drinking water?",
+          "answer": "Yes"
+        },
+        {
+          "eliminated_code": "LA32.0",
+          "reasoning": "The patient's report of skin spots or redness suggests a dermatological or infectious skin manifestation, which is inconsistent with a diagnosis of unspecified anemia. Therefore, anemia (LA32.0) is less directly related to the skin findings and can be reasonably eliminated.",
+          "question": "Do you notice any changes in your skin color or any unusual spots on your skin?",
+          "answer": "Yes"
+        },
+        {
+          "eliminated_code": "XA0Z",
+          "reasoning": "The patient's answer indicates palpitations or a racing heart, which is a symptom rather than a direct indicator of hypoxemia. Since hypoxemia (XA0Z) is a measurable oxygen deficiency, the symptom of a racing heart does not specifically confirm or rule out hypoxemia. Therefore, based on the clinical context and the symptom described, hypoxemia (XA0Z) can be reasonably eliminated as the primary diagnosis code in this scenario.",
+          "question": "Does it feel like your heart is racing or pounding more than usual?",
+          "answer": "Yes"
+        },
+        {
+          "eliminated_code": "BA60.0",
+          "reasoning": "The patient's symptoms are consistent with a systemic infectious process, and the question about worsening symptoms with activity suggests a dynamic condition like sepsis rather than a nonspecific febrile illness. Since the patient exhibits signs of systemic infection and sepsis, the diagnosis of a general febrile illness (BA60.0) is less specific and can be excluded. The other codes (RA01.0 and BA00.0) are more directly supported by the clinical findings, making BA60.0 the least appropriate to retain.",
+          "question": "Does it feel like your symptoms get worse when you are active or moving around?",
+          "answer": "Yes"
+        }
+      ],
+      "recommended_lab_tests": [
+        {
+          "category": "Laboratory",
+          "cost_tier": "Low",
+          "expected_findings": "Low hemoglobin levels indicating anemia, elevated white blood cell count suggesting infection or inflammation, and possible changes in platelet count.",
+          "reasoning": "To assess for anemia, leukocytosis, or leukopenia which can indicate infection or other hematological issues. Given the patient's symptoms of fever, fatigue, and hypoxemia, this test is critical for evaluating the extent of infection and the body's response.",
+          "test_name": "Complete Blood Count with Differential",
+          "urgency": "Immediate"
+        },
+        {
+          "category": "Laboratory",
+          "cost_tier": "Medium",
+          "expected_findings": "Growth of bacteria indicating sepsis; negative cultures would help rule out bacteremia.",
+          "reasoning": "To identify the causative organism in suspected sepsis (ICD RA01.0). Blood cultures are essential for confirming bacterial infection and guiding antibiotic therapy.",
+          "test_name": "Blood Cultures",
+          "urgency": "Immediate"
+        },
+        {
+          "category": "Laboratory",
+          "cost_tier": "Low",
+          "expected_findings": "Elevated glucose levels, possible electrolyte imbalances, and renal function parameters.",
+          "reasoning": "To evaluate electrolyte levels, kidney function, and glucose levels. This is crucial given the patient's hyperglycemia and dehydration.",
+          "test_name": "Basic Metabolic Panel (BMP)",
+          "urgency": "Immediate"
+        },
+        {
+          "category": "Laboratory",
+          "cost_tier": "Medium",
+          "expected_findings": "Elevated lactate levels indicating possible septic shock or severe infection.",
+          "reasoning": "To assess for lactic acidosis, which can occur in septic patients. Elevated lactate levels can indicate tissue hypoperfusion.",
+          "test_name": "Lactate Level",
+          "urgency": "Immediate"
+        },
+        {
+          "category": "Imaging",
+          "cost_tier": "High",
+          "expected_findings": "Possible signs of pulmonary embolism, pneumonia, or other thoracic abnormalities.",
+          "reasoning": "To evaluate for possible pulmonary embolism or other complications that may not be visible on X-ray, especially given the patient's hypoxemia and chest discomfort.",
+          "test_name": "Chest CT Scan",
+          "urgency": "Within 24h"
+        }
+      ],
+      "analysis_notes": "The selected tests focus on confirming the diagnosis of bacterial sepsis while also addressing the patient's dehydration and anemia. Immediate tests are prioritized to facilitate timely diagnosis and treatment, particularly given the patient's hypoxemia and high fever.",
+      "expert_review_package_created": true,
+      "generation_timestamp": "2025-09-20T00:06:23.891037",
+      "submission_for_review_timestamp": "2025-09-19T18:36:23.884Z"
+    },
+    "files_uploaded": {
+      "expert_review_submission": true,
+      "comprehensive_data_package": true
+    },
+    "timestamp": "2025-09-20T00:06:23.908279",
+    "data_source": "icd_generation",
+    "step_completed": true
+  },
+  "step_completion_status": {
+    "step1": {
+      "completed": true,
+      "timestamp": "2025-09-20T00:01:00.757283",
+      "form_fields_count": 1,
+      "ai_fields_count": 0,
+      "files_count": 0
+    },
+    "step2": {
+      "completed": true,
+      "timestamp": "2025-09-20T00:01:25.167561",
+      "form_fields_count": 10,
+      "ai_fields_count": 1,
+      "files_count": 1
+    },
+    "step3": {
+      "completed": true,
+      "timestamp": "2025-09-20T00:01:40.712176",
+      "form_fields_count": 8,
+      "ai_fields_count": 0,
+      "files_count": 0
+    },
+    "step4": {
+      "completed": true,
+      "timestamp": "2025-09-20T00:02:27.604572",
+      "form_fields_count": 4,
+      "ai_fields_count": 1,
+      "files_count": 0
+    },
+    "step5": {
+      "completed": true,
+      "timestamp": "2025-09-20T00:04:07.126892",
+      "form_fields_count": 1,
+      "ai_fields_count": 4,
+      "files_count": 2
+    },
+    "step6": {
+      "completed": true,
+      "timestamp": "2025-09-20T00:04:53.624206",
+      "form_fields_count": 3,
+      "ai_fields_count": 15,
+      "files_count": 0
+    },
+    "step7": {
+      "completed": true,
+      "timestamp": "2025-09-20T00:06:23.908279",
+      "form_fields_count": 6,
+      "ai_fields_count": 10,
+      "files_count": 2
+    }
+  }
+}
